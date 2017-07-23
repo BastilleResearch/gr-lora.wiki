@@ -40,4 +40,30 @@ $GRC_BLOCKS_PATH
 Device drivers and out of tree GNU Radio modules can be installed this way.  Device drivers can be run with local non-root permissions by configuring `udev` rules, which will require copying a `udev` rules file to `/etc/udev/rules.d`.  This one-time copy operation will require root.
 
 # `gr-lora` Installation
+`gr-lora` is installed as one installs any out of tree module.  The steps follow:
 
+## Install to custom destination (Recommended.  `/opt/gr-lora` may be replaced by a path of your choosing.)
+```
+sudo mkdir /opt/gr-lora
+sudo chown [USER]:[GROUP] /opt/gr-lora
+git clone git://github.com/BastilleResearch/gr-lora.git
+cd gr-lora
+mkdir build
+cd build
+cmake -DCMAKE_INSTALL_PREFIX=/opt/gr-lora ../
+make
+make install
+sudo ldconfig
+```
+
+## Install to default destination
+```
+git clone git://github.com/BastilleResearch/gr-lora.git
+cd gr-lora
+mkdir build
+cd build
+cmake ../
+make
+sudo make install
+sudo ldconfig
+```
