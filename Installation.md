@@ -7,7 +7,7 @@ There are a number of ways to install GNU Radio, including through your system p
 - https://wiki.gnuradio.org/index.php/BuildGuide
 - https://gnuradio.org/doc/doxygen/build_guide.html
 
-## Custom GNU Radio Installation
+## Configuring your GNU Radio Installation
 
 I install GNU Radio to a custom subdirectory under `/opt` that is owned by my user account, for example `/opt/gnuradio`.  This allows me to install and run GNU Radio without root.  Since /opt not a default system path, it requires manually extending system paths to include this search path.  Within `.bashrc`/`.zshrc`/equivalent, add:
 
