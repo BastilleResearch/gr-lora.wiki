@@ -42,7 +42,8 @@ Device drivers and out of tree GNU Radio modules can be installed this way.  Dev
 # `gr-lora` Installation
 `gr-lora` is installed as one installs any out of tree module.  The steps follow:
 
-## Install to custom destination (Recommended.  `/opt/gr-lora` may be replaced by a path of your choosing.)
+## Install to custom destination (recommended)
+`/opt/gr-lora` may be replaced with a path of your choosing.
 ```
 sudo mkdir /opt/gr-lora
 sudo chown [USER]:[GROUP] /opt/gr-lora
