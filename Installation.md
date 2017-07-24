@@ -37,6 +37,8 @@ export GRC_BLOCKS_PATH=\
 $GRC_BLOCKS_PATH
 ```
 
+Once your .*rc file is updated, either reboot or source it to update your path: `source [.bashrc|.zshrc]`
+
 Device drivers and out of tree GNU Radio modules can be installed this way.  Device drivers can be run with local non-root permissions by configuring `udev` rules, which will require copying a `udev` rules file to `/etc/udev/rules.d`.  This one-time copy operation will require root.
 
 # `gr-lora` Installation
@@ -68,3 +70,29 @@ make
 sudo make install
 sudo ldconfig
 ```
+
+Once complete, add `gr-lora`'s install paths to `CPATH`, `LD_LIBRARY_PATH`, `PYTHONPATH`, and `GRC_BLOCKS_PATH`.
+
+```
+export LD_LIBRARY_PATH=\
+/opt/gnuradio/lib:\
+/opt/gr-lora/lib:\
+$LD_LIBRARY_PATH
+
+export CPATH=\
+/opt/gnuradio/include:\
+/opt/gr-lora/include:\
+$CPATH
+
+export PYTHONPATH=\
+/opt/gnuradio/lib/python2.7/[site|dist]-packages:\
+/opt/gr-lora/lib/python2.7/[site|dist]-packages:\    #NB: system dependent `site-packages` or `dist-packages`
+$PYTHONPATH
+
+export GRC_BLOCKS_PATH=\
+/opt/gnuradio/share/gnuradio/grc/blocks:\
+/opt/gr-lora/share/gnuradio/grc/blocks:\
+$GRC_BLOCKS_PATH
+```
+
+As before, either reboot or source your `.*rc` file to update said paths.
