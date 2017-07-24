@@ -71,6 +71,8 @@ sudo make install
 sudo ldconfig
 ```
 
+## Configure system path
+
 Once complete, add `gr-lora`'s install paths to `CPATH`, `LD_LIBRARY_PATH`, `PYTHONPATH`, and `GRC_BLOCKS_PATH`.
 
 ```
