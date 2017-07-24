@@ -1,7 +1,7 @@
 **Skip ahead for `gr-lora` installation instructions.**
 
 # Dependencies
-`gr-lora` requires a working installation of GNU Radio, including development headers.
+`gr-lora` requires a working installation of GNU Radio, including development headers.  This is the only prerequisite.
 
 There are a number of ways to install GNU Radio, including through your system package manager (`aptitude`, `macports`, etc.) or GNU Radio's proprietary installation management system (`PYBombs`).  However, I recommend building from source.  It's not that hard to do, gives you insight into and control over what gets installed, and most importantly allows you to configure your install path and permissions.  See the following for more information:
 - https://wiki.gnuradio.org/index.php/BuildGuide
